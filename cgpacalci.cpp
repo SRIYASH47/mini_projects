@@ -11,62 +11,34 @@ void sgpa(){
             vector<string> sb={"CALCULUS FOR ENGINEERS ","ENGINEERING PHYSICS","DESIGN AND REALISATION","PROGRAMMING FOR PROBLEM SOLVING ","DIGITAL LOGIC DESIGN ","COMMUNICATION SKILLS ", "INDUSTRY INTEGRATED LEARNING PATHWAYS","ENGINEERING PHYSICS LAB "};
             int tc=22;
             vector<float>gp(8,0.0);
-            vector<int>cd(8,0);
+            vector<int>cd={4,3,3,5,3,1,2,1};
             cout<<"ENTER GRADE POINTS FOR : "<<endl;
             for(int i=0;i<8;i++){
                 cout<<sb[i]<<" : ";
                 cin>>gp[i];
             }
-            cout<<"   NOW CREDITS  "<<endl;
-            start:cout<<"ENTER YOUR CREDITS FOR SUBJECTS : "<<endl;
             float s=0;
             for(int i=0;i<8;i++){
-                cout<<sb[i]<<" : ";
-                cin>>cd[i];
-                s+=cd[i];
-                if(s>22){
-                    cout<<"GOING BEYOND RANGE!!!";
-                    cout<<"START AGAIN "<<endl;
-                    goto start;
+                s+=cd[i]*gp[i];
                 }
-            }
-            float sum=0;
-            for(int i=0;i<8;i++){
-                float pr=gp[i]*cd[i];
-                sum+=pr;
-            }
-            float sgpa=sum/tc;
+            float sgpa=s/tc;
             cout<<" YOUR SGPA IS : "<<fixed<<setprecision(2)<<sgpa<<endl;
         }
          else if(sem==2){
-            vector<string> sb={"DISCRETE STRUCTURES AND THEORY OF LOGIC ","LINEAR ALGEBRA FOR ENGINEERS","INTRODUCTION TO IOT ","INDUSTRY INTEGRATED LEARNING PATHWAYS ","DATA STRUCTURES ","COMPUTER ORGANIZATION AND ARCHITECTURE ", "PUBLIC SPEAKING SKILLS ","ENGINEERING PHYSICS LAB ","DESIGN THINKING FOR INNOVATION AND INTERNSHIP"};
+            vector<string> sb={"DISCRETE STRUCTURES AND THEORY OF LOGIC ","LINEAR ALGEBRA FOR ENGINEERS","INTRODUCTION TO IOT ","INDUSTRY INTEGRATED LEARNING PATHWAYS ","DATA STRUCTURES ","COMPUTER ORGANIZATION AND ARCHITECTURE ", "PUBLIC SPEAKING SKILLS ","DESIGN THINKING FOR INNOVATION AND INTERNSHIP"};
             int tc=23;
-            vector<float>gp(9,0.0);
-            vector<int>cd(9,0);
+            vector<float>gp(8,0.0);
+            vector<int>cd={3,4,3,3,5,3,1,1};
             cout<<"ENTER GRADE POINTS FOR : "<<endl;
-            for(int i=0;i<9;i++){
+            for(int i=0;i<8;i++){
                 cout<<sb[i]<<" : ";
                 cin>>gp[i];
             }
-            cout<<"   NOW CREDITS  "<<endl;
-            begin:cout<<"ENTER YOUR CREDITS FOR SUBJECTS : "<<endl;
             float s=0;
-            for(int i=0;i<9;i++){
-                cout<<sb[i]<<" : ";
-                cin>>cd[i];
-                s+=cd[i];
-                if(s>23){
-                    cout<<"GOING BEYOND RANGE!!!";
-                    cout<<"START AGAIN "<<endl;
-                    goto begin;
-                }
+            for(int i=0;i<8;i++){
+                s+=cd[i]*gp[i];
             }
-            float sum=0;
-            for(int i=0;i<9;i++){
-                float pr=gp[i]*cd[i];
-                sum+=pr;
-            }
-            float sgpa=sum/tc;
+            float sgpa=s/tc;
             cout<<" YOUR SGPA IS : "<<fixed<<setprecision(2)<<sgpa<<endl;
         }
         
@@ -88,7 +60,7 @@ int main(){
     cin>>c;
     c=tolower(c);
     if(c=='y'){
-    cout<<"WHAT WOULD YOU LIKE TO CALCULATE \n 1-> SGPA\n2-> CGPA";
+    cout<<"WHAT WOULD YOU LIKE TO CALCULATE \n 1-> SGPA\n2-> CGPA\n";
     int ch=0;
     cin>>ch;
     if(ch==1){

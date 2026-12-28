@@ -31,6 +31,5 @@ A lightweight C++ command-line utility built for 1st-year B.Tech CSE Core studen
 - [ ] Add letter-grade input support (`O`, `A+`, `A`, `B+`, etc.)
 
 ## Author
-## Author
 Built by **[SRIYASH47](https://github.com/SRIYASH47)** — 1st Year B.Tech CSE Core, KIET.
 
